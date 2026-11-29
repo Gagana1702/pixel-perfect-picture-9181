@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+
+- Keep wage records and language settings in browser localStorage, with pure wage calculations in `src/lib`, because the requested prototype must work offline without a backend.
+- Keep the dashboard, history, and entry experience in the root file-based route, with reusable voice and form modules under `src/components`, because they are views of one compact mobile-first tool.

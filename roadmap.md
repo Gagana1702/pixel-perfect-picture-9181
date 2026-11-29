@@ -1,0 +1,5 @@
+- [x] Build the welcome and language-selection screen.
+- [x] Add voice and manual workday recording with confirmation and correction.
+- [x] Add local sample data, earnings calculations, monthly chart, and editable history.
+- [x] Add responsive styling, accessibility states, tests, and run/deployment notes.
+- [ ] Verify the completed journey in the preview and commit the finished changes.
